@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+appsettings.Development.json
+
+# Environment / secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
